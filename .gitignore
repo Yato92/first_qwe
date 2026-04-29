@@ -1,1 +1,5 @@
 events.css
+*log
+*lov
+logs/*
+!qwe.js
